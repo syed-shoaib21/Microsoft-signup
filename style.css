@@ -1,0 +1,63 @@
+body{
+   background: #020024;
+background: linear-gradient(90deg, rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 35%, rgba(0, 212, 255, 1) 100%);
+position: relative;
+}
+
+
+.first{
+    text-align: center;
+    color: white;
+    text-decoration: underline black;
+    background: #020024;
+background: linear-gradient(90deg,rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 27%, rgba(0, 212, 255, 1) 100%);
+}
+.box{
+    width: 300px;
+    height: 240px;
+    background: white;
+    border: rgb(4, 0, 0) 1px solid ;
+    margin: auto;
+    border-color: white;
+    padding: 50px;
+    position: absolute;
+    top: 150px;
+    left: 450px;
+   
+
+}
+.signup{
+  font-size: medium;
+}
+
+input{
+    border: none;
+    outline: none;
+    border-radius: 1px ;
+    border-bottom: 2px black solid;
+}
+
+button{
+    width: 102px;
+    border: #020024;
+    
+}
+
+.button{
+    padding-left: 92px;
+}
+
+a{
+    color: rgb(48, 96, 168);
+}
+
+button:hover{
+ background-color:rgba(0, 212, 255, 1) ;
+  
+  transition: 1s ease-in;
+}    
+
+
+
+
+
